@@ -5089,8 +5089,8 @@
     },
     "bunny-girl-mafia-yufine": {
         "id": "c7016",
-        "_id": "uncharted-pioneer-politis",
-        "name": "Uncharted Pioneer Politis",
+        "_id": "bunny-girl-mafia-yufine",
+        "name": "Bunny Girl Mafia Yufine",
         "rarity": 5,
         "attribute": "ice",
         "role": "knight",
@@ -5102,8 +5102,8 @@
     },
     "bunny-girl-maid-cecilia": {
         "id": "c5002",
-        "_id": "uncharted-pioneer-politis",
-        "name": "Uncharted Pioneer Politis",
+        "_id": "bunny-girl-maid-cecilia",
+        "name": "Bunny Girl Maid Cecilia",
         "rarity": 5,
         "attribute": "wind",
         "role": "manauser",
