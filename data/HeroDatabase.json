@@ -4950,19 +4950,6 @@
             0
         ]
     },
-    "acolyte-of-the-end-kayron": {
-        "id": "c6023",
-        "_id": "acolyte-of-the-end-kayron",
-        "name": "Acolyte of the End Kayron",
-        "rarity": 5,
-        "attribute": "dark",
-        "role": "mage",
-        "sex": 1,
-        "zodiac": "scorpion",
-        "tags": [
-            0
-        ]
-    },
     "eye-of-the-abyss-fumyr": {
         "id": "c5147",
         "_id": "eye-of-the-abyss-fumyr",
@@ -5109,6 +5096,71 @@
         "role": "manauser",
         "sex": 2,
         "zodiac": "fish",
+        "tags": [
+            0
+        ]
+    },
+    "psyche": {
+        "id": "c2188",
+        "_id": "psyche",
+        "name": "Psyche",
+        "rarity": 5,
+        "attribute": "aether",
+        "role": "knight",
+        "sex": 2,
+        "zodiac": "fish",
+        "tags": [
+            0
+        ]
+    },
+    "nil": {
+        "id": "c1189",
+        "_id": "nil",
+        "name": "Nil",
+        "rarity": 5,
+        "attribute": "wind",
+        "role": "manauser",
+        "sex": 2,
+        "zodiac": "fish",
+        "tags": [
+            0
+        ]
+    },
+    "azure-blood-dancer-ravi": {
+        "id": "c5019",
+        "_id": "azure-blood-dancer-ravi",
+        "name": "Azure Blood Dancer Ravi",
+        "rarity": 5,
+        "attribute": "",
+        "role": "",
+        "sex": 2,
+        "zodiac": "",
+        "tags": [
+            0
+        ]
+    },
+    "scythe-of-illusion-sigret": {
+        "id": "c7072",
+        "_id": "scythe-of-illusion-sigret",
+        "name": "Scythe of Illusion Sigret",
+        "rarity": 5,
+        "attribute": "",
+        "role": "",
+        "sex": 2,
+        "zodiac": "",
+        "tags": [
+            0
+        ]
+    },
+    "acolyte-of-the-end-kayron": {
+        "id": "c6023",
+        "_id": "acolyte-of-the-end-kayron",
+        "name": "Acolyte of the End Kayron",
+        "rarity": 5,
+        "attribute": "dark",
+        "role": "mage",
+        "sex": 1,
+        "zodiac": "scorpion",
         "tags": [
             0
         ]

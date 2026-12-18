@@ -519,6 +519,17 @@
             1
         ]
     },
+    "dreamless-sleep": {
+        "_id": "dreamless-sleep",
+        "id": "0254",
+        "identifier": "",
+        "name": "Dreamless Sleep",
+        "rarity": 5,
+        "role": "manauser",
+        "tags": [
+            0
+        ]
+    },
     "dreamlike-holiday": {
         "_id": "dreamlike-holiday",
         "id": "art0207",

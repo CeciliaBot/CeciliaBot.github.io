@@ -2715,5 +2715,24 @@
       ],
       "a": [],
       "thumbnail": ""
+   },
+   {
+      "nid": 14670002,
+      "type": "mystic",
+      "dt": [
+         "2026-12-10T09:00:00Z",
+         "2026-12-31T02:59:59Z"
+      ],
+      "c": [
+         {
+            "id": "psyche",
+            "new": true
+         },
+         {
+            "id": "moon-bunny-dominiel"
+         }
+      ],
+      "a": [],
+      "thumbnail": ""
    }
 ]

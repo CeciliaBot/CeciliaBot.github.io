@@ -11393,5 +11393,26 @@
          }
       ],
       "thumbnail": ""
+   },
+   {
+      "nid": 14670002,
+      "type": "covenant",
+      "dt": [
+         "2026-12-17T03:00:00Z",
+         "2026-01-07T02:59:59Z"
+      ],
+      "c": [
+         {
+            "id": "nil",
+            "new": true
+         }
+      ],
+      "a": [
+         {
+            "id": "dreamless-sleep",
+            "new": true
+         }
+      ],
+      "thumbnail": ""
    } 
 ]
